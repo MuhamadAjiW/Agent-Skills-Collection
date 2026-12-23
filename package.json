@@ -1,0 +1,8 @@
+{
+  "name": "agent-skills-collection",
+  "version": "0.1.0",
+  "description": "Curated, Travail-adapted agent skills for authorized security testing.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "private": true
+}
